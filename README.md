@@ -1,75 +1,89 @@
-# React + TypeScript + Vite
+# Eshwar Siddartha T. — Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive personal portfolio showcasing my technical skills, projects, education, and development journey.
 
-Currently, two official plugins are available:
+🌐 **Live Portfolio:** https://eshwar-siddartha-portfolio.vercel.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+💻 **GitHub:** https://github.com/eshwarsiddarthat
 
-## React Compiler
+🔗 **LinkedIn:** https://www.linkedin.com/in/eshwar-siddartha-t-49a20129a
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+📧 **Email:** teshwarsiddarth@gmail.com
 
-## Expanding the ESLint configuration
+## About Me
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+I am a Software Developer with an interest in Python development and full-stack application development. I enjoy building practical applications, solving problems, and learning new technologies.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## Featured Projects
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+### 1. Appscrip Sentinel
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+Real-Time Device Monitoring & Incident Management Platform.
 
+- Real-time device monitoring.
+- Configurable alert rules.
+- Automated incident generation.
+- Duplicate event protection.
+- Offline event buffering and replay.
+
+**Technologies:** Python, FastAPI, SQLAlchemy, PostgreSQL, WebSockets, JavaScript.
+
+- [GitHub Repository](https://github.com/eshwarsiddarthat/appscrip-sentinel)
+- [Live Demo](https://appscrip-sentinel.onrender.com)
+
+### 2. ResolveIQ
+
+AI-Powered Support Ticket Management System.
+
+- AI-based ticket category and priority prediction.
+- Role-based admin and agent access.
+- Ticket assignment and status tracking.
+- Analytics and CSV export.
+
+**Technologies:** Python, Django REST Framework, React, PostgreSQL, Scikit-learn.
+
+- [Live Demo](https://resolveiq-frontend.vercel.app)
+
+## Technical Skills
+
+- **Programming:** Python, JavaScript, SQL
+- **Frontend:** React.js, HTML5, CSS3
+- **Backend:** FastAPI, Django, Django REST Framework, REST APIs
+- **Databases:** PostgreSQL, MySQL, SQLite
+- **Tools:** Git, GitHub, VS Code, Pytest
+
+## Education
+
+**B.E. – Artificial Intelligence and Machine Learning**
+
+Jyothy Institute of Technology, Bengaluru  
+2022–2026 | CGPA: 8.2/10
+
+## Training
+
+**Software Development Training – Dhee Coding Lab, Bengaluru**
+
+February 2026 – Present
+
+## Achievements
+
+- Second Prize – Project Exhibition, CSI & IEEE Student Chapter.
+- Participant – NeuralHack Hackathon.
+- Google Cloud Computing Foundations: Cloud Computing Fundamentals.
+
+## Run Locally
+
+```bash
+git clone https://github.com/eshwarsiddarthat/eshwar-siddartha-portfolio.git
+cd eshwar-siddartha-portfolio
+npm install
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+## Deployment
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+Deployed using Vercel with automatic deployments from GitHub.
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+---
 
-```
+**Thank you for visiting my portfolio!**
